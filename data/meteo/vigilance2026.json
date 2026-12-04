@@ -2288,5 +2288,15 @@
       "couleur": "vert",
       "risques": []
     }
+  },
+  "2026-12-04": {
+    "toulouse": {
+      "couleur": "vert",
+      "risques": []
+    },
+    "lezignan": {
+      "couleur": "vert",
+      "risques": []
+    }
   }
 }
