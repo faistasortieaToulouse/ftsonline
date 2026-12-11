@@ -2362,5 +2362,15 @@
         "Vent"
       ]
     }
+  },
+  "2026-12-11": {
+    "toulouse": {
+      "couleur": "vert",
+      "risques": []
+    },
+    "lezignan": {
+      "couleur": "vert",
+      "risques": []
+    }
   }
 }
