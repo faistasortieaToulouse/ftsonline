@@ -2444,8 +2444,8 @@
     "lezignan": {
       "couleur": "jaune",
       "risques": [
-        "Orages",
-        "Pluie"
+        "Pluie",
+        "Orages"
       ]
     }
   }
