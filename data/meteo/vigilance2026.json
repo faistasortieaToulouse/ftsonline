@@ -2500,5 +2500,18 @@
         "Pluie"
       ]
     }
+  },
+  "2026-12-23": {
+    "toulouse": {
+      "couleur": "vert",
+      "risques": []
+    },
+    "lezignan": {
+      "couleur": "jaune",
+      "risques": [
+        "Orages",
+        "Pluie"
+      ]
+    }
   }
 }
