@@ -2578,5 +2578,18 @@
         "Orages"
       ]
     }
+  },
+  "2026-12-29": {
+    "toulouse": {
+      "couleur": "vert",
+      "risques": []
+    },
+    "lezignan": {
+      "couleur": "jaune",
+      "risques": [
+        "Pluie",
+        "Orages"
+      ]
+    }
   }
 }
