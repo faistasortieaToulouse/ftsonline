@@ -11,5 +11,18 @@
         "Pluie"
       ]
     }
+  },
+  "2027-01-02": {
+    "toulouse": {
+      "couleur": "vert",
+      "risques": []
+    },
+    "lezignan": {
+      "couleur": "jaune",
+      "risques": [
+        "Orages",
+        "Pluie"
+      ]
+    }
   }
 }
